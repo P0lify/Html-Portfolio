@@ -8,37 +8,44 @@
       <h1>Pola Hanna</h1>
       <p>Professional Web Developer</p>
     </center>
-    <br />
-    <br />
     <!-- About Me -->
     <h2 style="color: rgb(53, 113, 197)">About Me</h2>
-    <br />
-    <br />
     <table width="100%">
       <tr>
-        <td width="30%">
-          <center>
-            <img width="200" src="images/images.png" alt="My Picture" />
-            <br />
-            <a target="_blank" href="https://www.facebook.com"
-              ><img
-                width="50px"
-                src="images/Facebook_f_logo_(2019).svg.webp"
-                alt="facebook"
-            /></a>
-            <a target="_blank" href="https://www.linkedin.com"
-              ><img
-                width="50px"
-                src="images/round-linkedin-logo-isolated-white-background_469489-985.avif"
-                alt="linkedin"
-            /></a>
-            <a target="_blank" href="https://www.instagram.com"
-              ><img width="50px" src="images/images.jpeg" alt="instagram"
-            /></a>
-            <a target="_blank" href="https://www.GitHub.com"
-              ><img width="50px" src="images/GitHub.webp" alt="Github"
-            /></a>
-          </center>
+        <td>
+          <table width="100%">
+            <tr>
+              <td width="300px">
+                <center>
+                  <img width="200" src="images/images.png" alt="My Picture" />
+                </center>
+              </td>
+            </tr>
+            <tr>
+              <td>
+                <center>
+                  <a target="_blank" href="https://www.facebook.com"
+                    ><img
+                      width="45px"
+                      src="images/Facebook_f_logo_(2019).svg.webp"
+                      alt="facebook"
+                  /></a>
+                  <a target="_blank" href="https://www.linkedin.com"
+                    ><img
+                      width="45px"
+                      src="images/round-linkedin-logo-isolated-white-background_469489-985.avif"
+                      alt="linkedin"
+                  /></a>
+                  <a target="_blank" href="https://www.instagram.com"
+                    ><img width="45px" src="images/images.jpeg" alt="instagram"
+                  /></a>
+                  <a target="_blank" href="https://www.GitHub.com"
+                    ><img width="45px" src="images/GitHub.webp" alt="Github"
+                  /></a>
+                </center>
+              </td>
+            </tr>
+          </table>
         </td>
         <td>
           <p>
@@ -46,8 +53,8 @@
             experience in creating innovative digital solutions. I specialize in
             full-stack development and have a keen interest in modem web
             technologies.
-            <br />
-            <br />
+          </p>
+          <p>
             My journey in web development started during my college years, and
             since then I've been continuously learning and adapting to new
             technologies. I believe in writing clean, efficient code and
@@ -240,19 +247,49 @@
             </td>
             <td>
               <p>Services Required (check all that apply):</p>
-              <input required type="checkbox" value="UI/UX" id="UI/UX" />
+              <input
+                required
+                type="checkbox"
+                value="UI/UX"
+                id="UI/UX"
+                name="services"
+              />
               <label for="UI/UX">UI/UX Design</label>
               <br />
-              <input required type="checkbox" value="frontend" id="frontend" />
+              <input
+                required
+                type="checkbox"
+                value="frontend"
+                id="frontend"
+                name="services"
+              />
               <label for="frontend">Frontend Development</label>
               <br />
-              <input required type="checkbox" value="backend" id="backtend" />
+              <input
+                required
+                type="checkbox"
+                value="backend"
+                id="backtend"
+                name="services"
+              />
               <label for="backtend">backtend Development</label>
               <br />
-              <input required type="checkbox" value="host" id="host" />
+              <input
+                required
+                type="checkbox"
+                value="host"
+                id="host"
+                name="services"
+              />
               <label for="host">Hosting & Deployment</label>
               <br />
-              <input required type="checkbox" value="support" id="support" />
+              <input
+                required
+                type="checkbox"
+                value="support"
+                id="support"
+                name="services"
+              />
               <label for="support">Maintenance & Support</label>
             </td>
           </tr>
@@ -270,11 +307,13 @@
         style="color: white; background-color: rgb(75, 150, 255)"
         type="submit"
         value="Send Message"
+        name="submit"
       />
       <input
         style="color: white; background-color: rgb(255, 83, 83)"
         type="reset"
         value="Clear Form"
+        name="reset"
       />
     </form>
   </body>
